@@ -26,4 +26,4 @@ To view, analyze, or edit this project, you will need:
 
 ## 👥 Authors
 
-*   **Erika Santano, Marta Dominguez Bartolome, Maria Reyes Verde, Paula Blasco ** - *3D Design, Modeling, and Assembly*
+*   **Erika Santano, Marta Dominguez Bartolome, Maria Reyes Verde, Paula Blasco** - *3D Design, Modeling, and Assembly*
